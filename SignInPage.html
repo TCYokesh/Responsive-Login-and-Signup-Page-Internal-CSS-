@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <style>
+        body{
+            background-color: rgb(180, 207, 217);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .main-container {
+            position: relative;
+            width: 900px;
+            height: 600px;
+            overflow: hidden;
+        }
+        .container1{
+            z-index: 0;
+            height: 600px;
+            width: 900px;
+            background-color: rgb(248, 246, 246);
+            border-radius: 20px 20px 20px 20px;
+            position: absolute;
+            top: 50px;
+        }
+        .SignIn{
+            height: 600px;
+            width: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .SignIn h1{
+            font-size: 40px;
+            padding-bottom: 20px;
+            font-weight: bolder;
+        }
+        .SignIn a{
+            color: rgb(156, 153, 153);
+            text-decoration: none;
+            padding-bottom: 30px;
+        }
+        .SignIn .icon{
+            position: absolute;
+            bottom: 330px;
+            left: 140px;  
+        }
+        .SignIn .icon a{
+            padding-right: 20px;
+            color: black;
+            text-decoration: none;
+        }
+        .Signup{
+            height: 600px;
+            width: 450px;
+            background-color: rgb(71, 46, 195);
+            position: absolute;
+            left: 450px;
+            border-radius: 150px 0px 0px 100px;
+        }
+        input{
+            height: 35px;
+            width: 300px;
+            background-color: rgb(241, 237, 237);
+            border: transparent;
+            
+            border-radius: 5px 5px 5px 5px;
+        }
+        .left1{
+            height: 40px;
+            width: 125px;
+            font-weight: bolder;
+            color: white;
+            background-color: rgb(71, 46, 195);
+            border-radius: 10px 10px 10px 10px;
+        }
+        .Signup{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color:white;
+        }
+        .Signup h4{
+            color: rgb(156, 153, 153);
+            padding: 0px 50px 0 50px;
+            text-align: center;
+        }
+        .Right1{
+            height: 40px;
+            width: 125px;
+            background-color: transparent;
+            color: white;
+            border-color: white;
+            border-radius: 12px;
+        }
+        .container2{
+            z-index: 2;
+            height: 600px;
+            width: 900px;
+            position: relative;
+            top: 42px;
+            border-radius: 20px 20px 20px 20px;
+            background-color: white;
+        }
+        .two{
+            position: absolute;
+            left: 450px;
+            height: 600px;
+            width: 450px;
+            border-radius: 20px 20px 20px 20px;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .icon{
+            padding-top: 0px;
+            padding-bottom: 30px;
+            padding-left: 18px;
+        }
+        input{
+            background-color: rgb(241, 237, 237);
+            border: transparent;
+        }
+        .Right2{
+            background-color: rgb(71, 46, 195);
+            color: white;
+            border: 3px solid white;
+            height: 40px;
+            width: 125px;
+            border-radius: 12px;
+        }
+        .SignUP1{
+            position: absolute;
+            height: 600px;
+            width: 450px;
+            border-radius: 0px 150px 100px 0px;
+            background-color: rgb(71, 46, 195);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+        .left2{
+            height: 50px;
+            width: 125px;
+            background-color: rgb(71, 46, 195);
+            border-radius: 16px;
+            border-color: white;
+            color: white;
+        }
+        .two .icon a{
+            padding-right: 20px;
+            color: black;
+            text-decoration: none;
+        }
+        .container1, .container2 {
+        position: absolute;
+        top: 0px;
+        width: 900px;
+        height: 600px;
+        transition: transform 2s ease-in-out;
+        }
+        .container1 { transform: translateX(0%); }
+        .container2 { transform: translateX(100%); }
+        .main-container.active .container1 { transform: translateX(-100%); }
+        .main-container.active .container2 { transform: translateX(0%); }
+    </style>
+</head>
+<body>
+    <div class="main-container" id="mainContainer">
+        <div class="container1">
+            <div class="SignIn">
+                <h1>SIGN IN</h1>
+                <div class="icon"> 
+                    <a href="#" class="fa-brands fa-youtube"></a>
+                    <a href="#" class="fa-brands fa-instagram"></a>
+                    <a href="#" class="fa-brands fa-facebook"></a>
+                    <a href="#" class="fa-brands fa-linkedin"></a>
+                </div>
+                <h4>Or use your email</h4>
+                <input type="text" name="UserName" placeholder="UserName">
+                <br>
+                <input type="text" name="Password" placeholder="Password">
+                <br>
+                <a href="#">Forget Your Password?</a>
+                <button class="left1">SIGN IN</button>
+                <div class="Signup">
+                    <h1>Hello, Friend!</h1>
+                    <h4>Register with your personal details to use this page's features</h4>
+                    <button class="Right1" id="goSignUp">Sign Up</button>
+                </div>
+            </div>
+        </div>
+        <div class="container2">
+            <div class="two">
+                    <h1>SIGN UP</h1>
+                    <div class="icon"> 
+                        <a href="#" class="fa-brands fa-youtube"></a>
+                        <a href="#" class="fa-brands fa-instagram"></a>
+                        <a href="#" class="fa-brands fa-facebook"></a>
+                        <a href="#" class="fa-brands fa-linkedin"></a>
+                    </div>
+                    <input type="text" name="Name" placeholder="Name">
+                    <br>
+                    <input type="text" name="email" placeholder="email">
+                    <br>
+                    <input type="text" name="Password" placeholder="Password">
+                    <br>
+                    <br>
+                    <button class="Right2"> Sign Up </button>
+            </div>
+            <div class="SignUP1">
+                <h1>Welcome Back!</h1>
+                <h4>Enter your personal details to use this sites features</h4>
+                <br>
+                <button class="left2" id="goSignIn">SIGN IN</button>
+            </div>
+        </div>
+    </div>
+    <script>
+    const mainContainer = document.getElementById('mainContainer');
+    document.getElementById('goSignUp').addEventListener('click', () => {
+        mainContainer.classList.add('active');
+    });
+    document.getElementById('goSignIn').addEventListener('click', () => {
+        mainContainer.classList.remove('active');
+    });
+</script>
+</body>
+</html>
